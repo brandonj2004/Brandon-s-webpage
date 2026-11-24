@@ -1,0 +1,29 @@
+{
+  "name": "musbud",
+  "version": "1.0.0",
+  "description": "MusBud backend",
+  "homepage": "https://github.com/brandonj2004/Brandon-s-webpage#readme",
+  "bugs": {
+    "url": "https://github.com/brandonj2004/Brandon-s-webpage/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brandonj2004/Brandon-s-webpage.git"
+  },
+  "license": "ISC",
+  "author": "Brandon Justin",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "dev": "nodemon index.js"
+},
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
