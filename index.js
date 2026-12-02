@@ -8,6 +8,8 @@ app.use(express.json())
 
 const userRoutes = require("./server/routes/user")
 
+const playlistRoutes = require("./server/routes/playlist")
+
 // CORS middleware
 app.use(function(req, res, next) {
 
@@ -21,6 +23,8 @@ app.use(function(req, res, next) {
 });
 
 app.use('/user', userRoutes)
+
+app.use("/playlist", playlistRoutes)
 
 const PORT = process.env.PORT || 3001
 
